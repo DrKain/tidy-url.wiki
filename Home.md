@@ -1,3 +1,9 @@
+## Badges
+
+[![NPM](https://img.shields.io/npm/v/tidy-url)](https://www.npmjs.com/package/tidy-url)
+[![NPM](https://img.shields.io/npm/dt/tidy-url)](https://www.npmjs.com/package/tidy-url)
+[![NPM](https://img.shields.io/npm/types/tidy-url)](https://www.npmjs.com/package/tidy-url)
+
 ## Install:  
 
 - [Browser](https://github.com/DrKain/tidy-url/wiki/Userscript)  
