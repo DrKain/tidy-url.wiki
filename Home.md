@@ -1,6 +1,7 @@
 ## Install:  
 
-[userscript](https://github.com/DrKain/tidy-url/wiki/Userscript) - [npm](https://github.com/DrKain/tidy-url/wiki/Node-Package)  
+- [Browser](https://github.com/DrKain/tidy-url/wiki/Userscript)  
+- [Node Package Manager](https://github.com/DrKain/tidy-url/wiki/Node-Package) (NPM)  
 
 ## Example
 
