@@ -3,6 +3,12 @@
 - [Browser](https://github.com/DrKain/tidy-url/wiki/Userscript)  
 - [Node Package Manager](https://github.com/DrKain/tidy-url/wiki/Node-Package) (NPM)  
 
+### How it works
+
+Simply reads each [URL Parameter](https://developer.mozilla.org/en-US/docs/Web/API/URLSearchParams) and deletes them if they're in the list of bad parameters. Regex is used to match the host and the page will only redirect if one or more search parameter has been deleted.  
+Some parameters are useful and required by websites to function so this helps avoid accidentally breaking pages.
+In some cases the URL itself needs to be modified.
+
 ## Example
 
 Turn these monstrosities:
