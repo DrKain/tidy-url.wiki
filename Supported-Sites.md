@@ -3,13 +3,13 @@ Below is a list of websites that have unique rules made just for them.
   
 If you want a website added [click here](https://github.com/DrKain/tidy-url/issues/new?assignees=&labels=&template=add-website.md&title=Website%3A+example.com)  
 
-Total unique rules: 89+
+Total unique rules: 90+
 
 
 | Match                | Rules |
 | :------------------- | :---- |
 | aliexpress.com       | 17    |
-| amazon.com           | 14    |
+| amazon.com           | 19    |
 | audible.com          | 6     |
 | bandcamp.com         | 7     |
 | blog.twitch.tv       | 1     |
