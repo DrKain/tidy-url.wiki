@@ -3,7 +3,7 @@ Below is a list of websites that have unique rules made just for them.
   
 If you want a website added [click here](https://github.com/DrKain/tidy-url/issues/new?assignees=&labels=&template=add-website.md&title=Website%3A+example.com)  
 
-Total unique Rules: 103
+Total unique rules: 103
 
 | Match                | Rules |
 | :------------------- | :---- |
