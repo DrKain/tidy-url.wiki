@@ -1,6 +1,6 @@
 #### Warning  
 
-| :warning: This may break certain functions on the websites it cleans. If you encounter an error please open an [issue](https://github.com/DrKain/tidy-url/issues) |
+| :warning: If you encounter an error please open an [issue](https://github.com/DrKain/tidy-url/issues) on GitHub |
 | :-- |
   
 #### Steps  
