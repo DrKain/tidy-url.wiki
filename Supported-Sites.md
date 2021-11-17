@@ -3,12 +3,12 @@ Below is a list of websites that have unique rules made just for them.
   
 If you want a website added [click here](https://github.com/DrKain/tidy-url/issues/new?assignees=&labels=&template=add-website.md&title=Website%3A+example.com)  
 
-Total unique rules: 159
+Total unique rules: 162
 
 | Match                  | Rules |
 | :--------------------- | :---- |
 | adtraction.com         | 1     |
-| aliexpress.com         | 17    |
+| aliexpress.com         | 19    |
 | amazon.com             | 24    |
 | audible.com            | 6     |
 | bandcamp.com           | 8     |
@@ -31,6 +31,7 @@ Total unique rules: 159
 | itch.io                | 1     |
 | linkedin.com           | 11    |
 | medium.com             | 1     |
+| microsoft.com          | 1     |
 | mightyape              | 1     |
 | music.apple.com        | 5     |
 | newsweek.com           | 1     |
