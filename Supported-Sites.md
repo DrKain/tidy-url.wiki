@@ -1,4 +1,4 @@
-The 10 global rules will remove tracking parameters on hundreds of websites, but not all.
+The 21 global rules will remove tracking parameters on hundreds of websites, but not all.
 Below is a list of websites that have unique rules made just for them.   
   
 If you want a website added [click here](https://github.com/DrKain/tidy-url/issues/new?assignees=&labels=&template=add-website.md&title=Website%3A+example.com)  
