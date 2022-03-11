@@ -40,25 +40,11 @@ TidyURL.clean('https://open.spotify.com/track/1hhZQVLXpg10ySFQFxGbih?si=-k8RwDQw
 ```
 
 Output:
-```js
-{
-  url: 'https://open.spotify.com/track/1hhZQVLXpg10ySFQFxGbih',
-  info: {
-    original: 'https://open.spotify.com/track/1hhZQVLXpg10ySFQFxGbih?si=-k8RwDQwTCK923jxZuy07w&utm_source=copy-link',
-    reduction: 47,
-    replace: [],
-    remove: [
-      'ga_source',    'ga_medium',
-      'ga_term',      'ga_content',
-      'ga_campaign',  'ga_place',
-      'utm_campaign', 'utm_source',
-      'utm_medium',   'utm_content',
-      'utm_term',     'gclid',
-      'gclsrc',       'si',
-      'utm_source',   'context'
-    ],
-    match: [ [Object], [Object] ],
-    custom: false
-  }
-}
+```
+Target: https://open.spotify.com/track/1hhZQVLXpg10ySFQFxGbih?si=-k8RwDQwTCK923jxZuy07w&utm_source=copy-link
+Origin: https://open.spotify.com
+Matched Global (/.*/)
+Matched spotify (/open.spotify.com/i)
+Deleted 2 items: si utm_source
+Final: https://open.spotify.com/track/1hhZQVLXpg10ySFQFxGbih
 ```
