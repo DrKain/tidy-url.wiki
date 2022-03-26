@@ -5,7 +5,7 @@
   
 #### Steps  
 
-1. Install Tampermonkey for [Chrome, Microsoft Edge, Safari, Opera Next or Firefox](https://www.tampermonkey.net/)
+1. Install [ViolentMonkey](https://violentmonkey.github.io/) <sup>(recommended)</sup> or [TamperMonkey](https://www.tampermonkey.net/)        
 2. Click [this link](https://github.com/DrKain/tidy-url/raw/main/data/tidy.user.js)
 3. Done
 
