@@ -6,8 +6,10 @@
 
 ## Install:  
 
-- [Browser](https://github.com/DrKain/tidy-url/wiki/Userscript)  
 - [Node Package Manager](https://github.com/DrKain/tidy-url/wiki/Node-Package) (NPM)  
+- [Browser](https://github.com/DrKain/tidy-url/wiki/Userscript) (userscript)   
+- [jsDelivr](https://github.com/DrKain/tidy-url/wiki/jsDelivr)  
+
 
 ### How it works
 
