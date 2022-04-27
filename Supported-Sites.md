@@ -1,23 +1,26 @@
+> *This page is manually updated and may be out of date. See [this](https://github.com/DrKain/tidy-url/blob/main/data/supported-sites.txt) link for the auto-generated rules list.*
+
 The 21 global rules will remove tracking parameters on thousands of websites, but many will use custom parameters that require extra cleaning.  
 Below is a list of websites that have unique rules made just for them.   
   
 If you want a website added [click here](https://github.com/DrKain/tidy-url/issues/new?assignees=&labels=&template=add-website.md&title=Website%3A+example.com)  
 
-Total unique rules: 214
+Total unique rules: 225
 
 | Match                  | Rules |
 | :--------------------- | :---- |
 | adtraction.com         | 1     |
-| aliexpress.com         | 27    |
+| aliexpress.com         | 26    |
 | amazon.com             | 24    |
 | audible.com            | 6     |
 | bandcamp.com           | 8     |
 | berrybase.de           | 1     |
 | blog.twitch.tv         | 1     |
+| cnbc.com               | 1     |
 | discord.com            | 1     |
 | dpbolvw.net            | 1     |
 | ebay.com               | 16    |
-| facebook.com           | 3     |
+| facebook.com           | 6     |
 | fanatical.com          | 5     |
 | findojobs.co.nz        | 1     |
 | gamebillet.com         | 1     |
@@ -25,7 +28,7 @@ Total unique rules: 214
 | gamesload.com          | 1     |
 | gog.com                | 1     |
 | google.com             | 16    |
-| greenmangaming.com     | 2     |
+| greenmangaming.com     | 4     |
 | hubspot.com            | 2     |
 | humblebundle.com       | 5     |
 | imdb.com               | 7     |
@@ -51,10 +54,12 @@ Total unique rules: 214
 | spotify.com            | 3     |
 | steamcommunity.com     | 1     |
 | store.steampowered.com | 1     |
+| techcrunch.com         | 3     |
 | tiktok.com             | 10    |
 | twitch.tv              | 3     |
 | twitter.com            | 4     |
 | voidu.com              | 1     |
 | wingamestore.com       | 1     |
+| yahoo.com              | 3     |
 | yandex.com             | 5     |
 | youtube.com            | 2     |
