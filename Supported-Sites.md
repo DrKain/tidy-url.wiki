@@ -5,17 +5,19 @@ Below is a list of websites that have unique rules made just for them.
   
 If you want a website added [click here](https://github.com/DrKain/tidy-url/issues/new?assignees=&labels=&template=add-website.md&title=Website%3A+example.com)  
 
-Total unique rules: 225
+Total unique rules: 237
 
 | Match                  | Rules |
 | :--------------------- | :---- |
 | adtraction.com         | 1     |
-| aliexpress.com         | 26    |
+| aliexpress.com         | 27    |
 | amazon.com             | 24    |
+| ampproject.org         | 4     |
 | audible.com            | 6     |
 | bandcamp.com           | 8     |
 | berrybase.de           | 1     |
 | blog.twitch.tv         | 1     |
+| bostonglobe.com        | 1     |
 | cnbc.com               | 1     |
 | discord.com            | 1     |
 | dpbolvw.net            | 1     |
@@ -23,7 +25,6 @@ Total unique rules: 225
 | facebook.com           | 6     |
 | fanatical.com          | 5     |
 | findojobs.co.nz        | 1     |
-| gamebillet.com         | 1     |
 | gamebillet.com         | 1     |
 | gamesload.com          | 1     |
 | gog.com                | 1     |
@@ -39,12 +40,13 @@ Total unique rules: 225
 | linkedin.com           | 11    |
 | linksynergy.com        | 2     |
 | medium.com             | 1     |
-| microsoft.com          | 1     |
+| microsoft.com          | 2     |
 | mightyape              | 1     |
 | msn.com                | 3     |
 | music.apple.com        | 5     |
-| newsweek.com           | 1     |
+| newsweek.com           | 2     |
 | nuuvem.com             | 3     |
+| office.com             | 1     |
 | pixiv.net              | 3     |
 | play.google.com        | 1     |
 | plex.tv                | 4     |
@@ -55,6 +57,7 @@ Total unique rules: 225
 | steamcommunity.com     | 1     |
 | store.steampowered.com | 1     |
 | techcrunch.com         | 3     |
+| ticketmaster.co.nz     | 4     |
 | tiktok.com             | 10    |
 | twitch.tv              | 3     |
 | twitter.com            | 4     |
