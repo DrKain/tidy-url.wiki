@@ -46,7 +46,6 @@ Total unique rules: 310
 | imdb.com               | 8     |
 | imgur.com              | 1     |
 | imp.i305175.net        | 1     |
-| imp.i305175.net        | 1     |
 | indeed.com             | 2     |
 | instagram.com          | 1     |
 | itch.io                | 1     |
