@@ -5,18 +5,19 @@ Below is a list of websites that have unique rules made just for them.
   
 If you want a website added [click here](https://github.com/DrKain/tidy-url/issues/new?assignees=&labels=&template=add-website.md&title=Website%3A+example.com)  
 
-Total unique rules: 321
+Total unique rules: 366
 
 | Match                  | Rules |
 | :--------------------- | :---- |
 | 2game.com              | 1     |
 | adtraction.com         | 1     |
 | aliexpress.com         | 42    |
-| amazon.com             | 25    |
-| ampproject.org         | 4     |
+| amazon.com             | 26    |
+| ampproject.org         | 5     |
 | anrdoezrs.net          | 1     |
 | apple.com              | 9     |
 | audible.com            | 6     |
+| baidu.com              | 30    |
 | bandcamp.com           | 8     |
 | berrybase.de           | 1     |
 | blog.twitch.tv         | 1     |
@@ -30,7 +31,7 @@ Total unique rules: 321
 | ebay.com               | 21    |
 | emjcd.com              | 1     |
 | etsy.com               | 6     |
-| facebook.com           | 6     |
+| facebook.com           | 7     |
 | fanatical.com          | 5     |
 | findojobs.co.nz        | 1     |
 | flexlinkspro.com       | 1     |
@@ -42,7 +43,7 @@ Total unique rules: 321
 | getmusicbee.com        | 1     |
 | go2cloud.org           | 1     |
 | gog.com                | 1     |
-| google.com             | 16    |
+| google.com             | 17    |
 | greenmangaming.com     | 4     |
 | hbomax.com             | 1     |
 | hubspot.com            | 2     |
@@ -51,11 +52,11 @@ Total unique rules: 321
 | imgur.com              | 1     |
 | imp.i305175.net        | 1     |
 | indeed.com             | 2     |
-| instagram.com          | 1     |
+| instagram.com          | 2     |
 | itch.io                | 1     |
 | jdoqocy.com            | 1     |
 | linkedin.com           | 11    |
-| linksynergy.com        | 2     |
+| linksynergy.com        | 3     |
 | medium.com             | 1     |
 | microsoft.com          | 2     |
 | mightyape              | 1     |
@@ -69,6 +70,7 @@ Total unique rules: 321
 | pixiv.net              | 3     |
 | play.google.com        | 1     |
 | plex.tv                | 4     |
+| primevideo.com         | 2     |
 | qflm.net               | 1     |
 | ranker.com             | 5     |
 | reddit.com             | 2     |
@@ -76,6 +78,7 @@ Total unique rules: 321
 | shopee.com             | 8     |
 | sjv.io                 | 1     |
 | spotify.com            | 4     |
+| squarespace.com        | 6     |
 | startpage.com          | 1     |
 | steamcommunity.com     | 1     |
 | store.steampowered.com | 1     |
@@ -92,4 +95,4 @@ Total unique rules: 321
 | wingamestore.com       | 1     |
 | yahoo.com              | 3     |
 | yandex.com             | 5     |
-| youtube.com            | 6     |
+| youtube.com            | 7     |
