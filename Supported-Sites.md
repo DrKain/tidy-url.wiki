@@ -1,6 +1,6 @@
 > *This page is manually updated and may be out of date. See [this](https://github.com/DrKain/tidy-url/blob/main/data/supported-sites.txt) link for the auto-generated rules list.*
 
-The 40+ global rules will remove tracking parameters on thousands of websites, but many will use custom parameters that require extra cleaning.  
+The 60+ global rules will remove tracking parameters on thousands of websites, but many will use custom parameters that require extra cleaning.  
 Below is a list of websites that have unique rules made just for them.   
   
 If you want a website added [click here](https://github.com/DrKain/tidy-url/issues/new?assignees=&labels=&template=add-website.md&title=Website%3A+example.com)  
