@@ -5,18 +5,20 @@ Below is a list of websites that have unique rules made just for them.
   
 If you want a website added [click here](https://github.com/DrKain/tidy-url/issues/new?assignees=&labels=&template=add-website.md&title=Website%3A+example.com)  
 
-Total unique rules: 479
+Total unique rules: 502
 
 | Match                  | Rules |
 | :--------------------- | :---- |
 | 2game.com              | 1     |
 | adtraction.com         | 1     |
 | aliexpress.com         | 42    |
-| amazon.com             | 26    |
+| amazon.com             | 29    |
+| amp.scmp.com           | 1     |
 | ampproject.org         | 5     |
 | anrdoezrs.net          | 1     |
-| apple.com              | 9     |
+| apple.com              | 10    |
 | audible.com            | 6     |
+| awin1.com              | 4     |
 | awstrack.me            | 1     |
 | baidu.com              | 30    |
 | bandcamp.com           | 8     |
@@ -26,7 +28,9 @@ Total unique rules: 479
 | blog.twitch.tv         | 1     |
 | bn5x.net               | 1     |
 | bostonglobe.com        | 1     |
+| castorama.fr           | 1     |
 | cnbc.com               | 1     |
+| cnn.com                | 1     |
 | cookiepro.com          | 2     |
 | countdown.co.nz        | 4     |
 | discord.com            | 1     |
@@ -54,7 +58,7 @@ Total unique rules: 479
 | hbomax.com             | 1     |
 | hubspot.com            | 2     |
 | humblebundle.com       | 5     |
-| imdb.com               | 10    |
+| imdb.com               | 11    |
 | imgur.com              | 1     |
 | imp.i305175.net        | 1     |
 | indeed.com             | 2     |
@@ -63,15 +67,17 @@ Total unique rules: 479
 | itch.io                | 1     |
 | jdoqocy.com            | 1     |
 | jf79.net               | 4     |
+| justwatch.com          | 5     |
 | ko-fi.com              | 2     |
 | l.messenger.com        | 1     |
-| linkedin.com           | 11    |
+| linkedin.com           | 12    |
 | linksynergy.com        | 3     |
 | macgamestore.com       | 1     |
 | manymorestores.com     | 1     |
 | medium.com             | 1     |
 | microsoft.com          | 2     |
 | mightyape              | 1     |
+| mouser.com             | 1     |
 | msn.com                | 3     |
 | music.apple.com        | 5     |
 | nbcnews.com            | 1     |
@@ -86,7 +92,9 @@ Total unique rules: 479
 | playbook.com           | 1     |
 | plex.tv                | 4     |
 | primevideo.com         | 2     |
+| psychologytoday.com    | 1     |
 | qflm.net               | 1     |
+| quizlet.com            | 2     |
 | ranker.com             | 5     |
 | reddit.com             | 2     |
 | redirect.viglink.com   | 1     |
@@ -97,6 +105,7 @@ Total unique rules: 479
 | startpage.com          | 1     |
 | steamcommunity.com     | 1     |
 | store.steampowered.com | 1     |
+| syteapi.com            | 1     |
 | techcrunch.com         | 3     |
 | thewarehouse.co.nz     | 6     |
 | threadless.com         | 3     |
