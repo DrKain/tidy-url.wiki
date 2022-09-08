@@ -28,7 +28,15 @@ Using this information we can create the decode rule:
 { "param": "d", "lookFor": "destinationUrl" }
 ```  
 
-When applied, tidy-url will attempt to decode, parse and extract the `destinationUrl` using the `d` parameter. If any part of this process fails the rule will be skipped and an error will be logged to the console (assuming silent is false).
+When applied, tidy-url will attempt to decode, parse and extract the `destinationUrl` using the `d` parameter. If any part of this process fails the rule will be skipped and an error will be logged to the console (assuming silent is false).  
+
+If the decoded result is **not** a JSON object then the result will be considered a URL, ignoring the `lookFor` param.  
+The URL must be valid for this rule to pass.  
+ 
+```
+Input: https://website.com/tracker?d=aHR0cHM6Ly9naXRodWIuY29tLwQ%3D%3D
+Result: https://github.com
+```
 
 ### Note  
   
