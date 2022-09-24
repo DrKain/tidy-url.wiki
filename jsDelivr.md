@@ -12,7 +12,7 @@ https://cdn.jsdelivr.net/gh/DrKain/tidy-url/lib/tidyurl.min.js
 Or a specific version from NPM (recommended):  
   
 ```
-https://cdn.jsdelivr.net/npm/tidy-url@1.2/lib/tidyurl.min.js
+https://cdn.jsdelivr.net/npm/tidy-url@1.6/lib/tidyurl.min.js
 ```
 
 ### Example
