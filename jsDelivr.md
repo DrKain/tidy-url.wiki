@@ -20,7 +20,7 @@ https://cdn.jsdelivr.net/npm/tidy-url@1.6/lib/tidyurl.min.js
 You'd use this like so:
 
 ```html
-<script src='https://cdn.jsdelivr.net/npm/tidy-url@1.2/lib/tidyurl.min.js'>
+<script src='https://cdn.jsdelivr.net/npm/tidy-url@1.6/lib/tidyurl.min.js'>
 ```
 ```js
 tidyurl.clean('https://google.com');
@@ -28,7 +28,7 @@ tidyurl.clean('https://google.com');
 
 ### Userscript
 
-You can also add this to any userscript with the following line:  
+You can also add this to any UserScript with the following line:  
 
 ```js
 // @require      https://cdn.jsdelivr.net/gh/DrKain/tidy-url/lib/tidyurl.min.js
