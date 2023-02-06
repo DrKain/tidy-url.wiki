@@ -5,7 +5,7 @@ Below is a list of websites that have unique rules made just for them.
   
 If you want a website added [click here](https://github.com/DrKain/tidy-url/issues/new?assignees=&labels=&template=add-website.md&title=Website%3A+example.com)  
 
-Total unique rules: 551
+Total unique rules: 575
 
 | Match                         | Rules |
 | :---------------------------- | :---- |
@@ -45,7 +45,7 @@ Total unique rules: 551
 | facebook.com                  | 8     |
 | fanatical.com                 | 5     |
 | findojobs.co.nz               | 1     |
-| fiverr.com                    | 1     |
+| fiverr.com                    | 6     |
 | flexlinkspro.com              | 1     |
 | frankenergie.nl               | 1     |
 | gamebillet.com                | 1     |
@@ -73,6 +73,7 @@ Total unique rules: 551
 | jf79.net                      | 4     |
 | justwatch.com                 | 5     |
 | ko-fi.com                     | 2     |
+| kqzyfj.com                    | 3     |
 | l.messenger.com               | 1     |
 | linkedin.com                  | 12    |
 | linksynergy.com               | 3     |
@@ -86,6 +87,7 @@ Total unique rules: 551
 | mouser.com                    | 1     |
 | msn.com                       | 3     |
 | music.apple.com               | 5     |
+| mylondon.news                 | 3     |
 | nbcnews.com                   | 1     |
 | newsflare.com                 | 1     |
 | newsweek.com                  | 2     |
