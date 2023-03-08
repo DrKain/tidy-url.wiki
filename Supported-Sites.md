@@ -5,7 +5,7 @@ Below is a list of websites that have unique rules made just for them.
   
 If you want a website added [click here](https://github.com/DrKain/tidy-url/issues/new?assignees=&labels=&template=add-website.md&title=Website%3A+example.com)  
 
-Total unique rules: 575
+Total unique rules: 595
 
 | Match                         | Rules |
 | :---------------------------- | :---- |
@@ -59,6 +59,7 @@ Total unique rules: 575
 | google.com                    | 18    |
 | greenmangaming.com            | 5     |
 | hbomax.com                    | 1     |
+| honeycode.aws                 | 12    |
 | hubspot.com                   | 2     |
 | humblebundle.com              | 5     |
 | imdb.com                      | 11    |
@@ -80,6 +81,8 @@ Total unique rules: 575
 | lowes.com                     | 3     |
 | macgamestore.com              | 1     |
 | manymorestores.com            | 1     |
+| marca.com                     | 3     |
+| marcaentradas.com             | 2     |
 | matomo.org                    | 15    |
 | medium.com                    | 1     |
 | microsoft.com                 | 2     |
@@ -135,6 +138,6 @@ Total unique rules: 575
 | wingamestore.com              | 1     |
 | wish.com                      | 1     |
 | wsj.com                       | 1     |
-| yahoo.com                     | 3     |
+| yahoo.com                     | 6     |
 | yandex.com                    | 5     |
 | youtube.com                   | 7     |
