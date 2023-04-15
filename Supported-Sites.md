@@ -1,11 +1,11 @@
 > *This page is manually updated and may be out of date. See [this](https://github.com/DrKain/tidy-url/blob/main/data/supported-sites.txt) link for the auto-generated rules list.*
 
-The 60+ global rules will remove tracking parameters on thousands of websites, but many will use custom parameters that require extra cleaning.  
+The 84+ global rules will remove tracking parameters on thousands of websites, but many will use custom parameters that require extra cleaning.  
 Below is a list of websites that have unique rules made just for them.   
   
 If you want a website added [click here](https://github.com/DrKain/tidy-url/issues/new?assignees=&labels=&template=add-website.md&title=Website%3A+example.com)  
 
-Total unique rules: 595
+Total unique rules: 608
 
 | Match                         | Rules |
 | :---------------------------- | :---- |
@@ -56,7 +56,7 @@ Total unique rules: 595
 | getmusicbee.com               | 1     |
 | go2cloud.org                  | 1     |
 | gog.com                       | 1     |
-| google.com                    | 18    |
+| google.com                    | 19    |
 | greenmangaming.com            | 5     |
 | hbomax.com                    | 1     |
 | honeycode.aws                 | 12    |
@@ -92,6 +92,7 @@ Total unique rules: 595
 | music.apple.com               | 5     |
 | mylondon.news                 | 3     |
 | nbcnews.com                   | 1     |
+| news.artnet.com               | 1     |
 | newsflare.com                 | 1     |
 | newsweek.com                  | 2     |
 | noctre.com                    | 1     |
@@ -120,6 +121,7 @@ Total unique rules: 595
 | startpage.com                 | 1     |
 | steamcommunity.com            | 1     |
 | store.steampowered.com        | 1     |
+| studentbeans.com              | 1     |
 | syteapi.com                   | 1     |
 | techcrunch.com                | 3     |
 | thewarehouse.co.nz            | 6     |
@@ -130,7 +132,7 @@ Total unique rules: 595
 | transparency.fb.com           | 1     |
 | tvguide.com                   | 1     |
 | twitch.tv                     | 3     |
-| twitter.com                   | 4     |
+| twitter.com                   | 5     |
 | voidu.com                     | 1     |
 | washingtonpost.com            | 2     |
 | watchworthy.app               | 1     |
