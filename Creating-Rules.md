@@ -49,6 +49,10 @@ const example2 = 'website.com/search?q=google.com';
 
 <sup>Type: Array</sup>  
 An array of parameters. Any parameter (case-insensitive) found in this array will be removed from the URL when cleaning regardless of the value. 
+A rule should **not** be added if it modifies the page based on the value. It should not be added if the website automatically re-adds the parameter as this can cause a loop.
+A bad parameter is a parameter that is used for tracking, analytics and/or has no effect on the page regardless of the value.  
+Any new rules added **must** be tested as much as possible! If a website breaks as a result of the parameter please open an issue on GitHub so it can be fixed ASAP.
+
 
 ```
 Example: website.com?foo=bar&fizz=buzz
