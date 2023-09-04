@@ -5,7 +5,7 @@ Below is a list of websites that have unique rules made just for them.
   
 If you want a website added [click here](https://github.com/DrKain/tidy-url/issues/new?assignees=&labels=&template=add-website.md&title=Website%3A+example.com)  
 
-Total unique rules: 664
+Total unique rules: 694
 
 | Match                         | Rules |
 | :---------------------------- | :---- |
@@ -33,6 +33,7 @@ Total unique rules: 664
 | boxofficemojo.com             | 1     |
 | castorama.fr                  | 1     |
 | change.org                    | 1     |
+| click.pstmrk.it               | 1     |
 | cnbc.com                      | 1     |
 | cnn.com                       | 1     |
 | cookiepro.com                 | 2     |
@@ -79,6 +80,7 @@ Total unique rules: 664
 | jf79.net                      | 4     |
 | joybuggy.com                  | 1     |
 | justwatch.com                 | 5     |
+| knowyourmeme.com              | 1     |
 | ko-fi.com                     | 2     |
 | kqzyfj.com                    | 3     |
 | l.messenger.com               | 1     |
@@ -101,11 +103,13 @@ Total unique rules: 664
 | nbcnews.com                   | 1     |
 | news.artnet.com               | 1     |
 | newsflare.com                 | 1     |
+| newsletter.manor.ch           | 1     |
 | newsweek.com                  | 2     |
 | noctre.com                    | 1     |
 | nova.cz                       | 1     |
 | nuuvem.com                    | 3     |
 | office.com                    | 1     |
+| ojrq.net                      | 1     |
 | pbtech.co.nz                  | 1     |
 | pinterest.com                 | 1     |
 | pixiv.net                     | 3     |
@@ -113,6 +117,7 @@ Total unique rules: 664
 | playbook.com                  | 1     |
 | plex.tv                       | 4     |
 | primevideo.com                | 2     |
+| producthunt.com               | 1     |
 | psychologytoday.com           | 1     |
 | qflm.net                      | 1     |
 | quizlet.com                   | 2     |
@@ -136,9 +141,10 @@ Total unique rules: 664
 | thewarehouse.co.nz            | 6     |
 | threadless.com                | 3     |
 | ticketmaster.co.nz            | 1     |
-| tiktok.com                    | 18    |
+| tiktok.com                    | 23    |
 | tiktok.com/link               | 1     |
 | tkqlhce.com                   | 1     |
+| track.roeye.co.nz             | 1     |
 | transparency.fb.com           | 1     |
 | tvguide.com                   | 1     |
 | twitch.tv                     | 3     |
@@ -152,4 +158,4 @@ Total unique rules: 664
 | wsj.com                       | 1     |
 | yahoo.com                     | 6     |
 | yandex.com                    | 5     |
-| youtube.com                   | 7     |
+| youtube.com                   | 8     |
