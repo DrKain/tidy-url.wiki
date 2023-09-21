@@ -2,6 +2,8 @@ This page details the functionality of rules with examples to help you understan
 Each rule should contain at least a unique name and a match regex. All other options are not required for the rule to be processed.  
 One rule can have multiple handlers, an example rule is as follows:
 
+Explanation of how the versioning works found here: https://github.com/DrKain/tidy-url/wiki/Versions  
+
 ```js
 {
   name: 'google.com',
