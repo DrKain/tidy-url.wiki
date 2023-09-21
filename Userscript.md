@@ -18,6 +18,5 @@ If you encounter any broken links please report them on GitHub. I will be more t
 #### Updates
 
 As long as you have automatic updates enabled in settings the script should stay up to date!  
-The way the versioning works:
 
 ![1](https://i.imgur.com/5VsbMAX.png)  
