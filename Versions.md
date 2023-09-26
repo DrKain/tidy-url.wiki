@@ -10,8 +10,7 @@ This refers to a major code change that is unlikely to be compatible with older 
 
 ## Minor  
 
-This refers to minor code changes and bug fixes that should not require changes when relied upon as a dependent, this includes support for new handlers or fixing existing handlers that are not working as expected. This should be compatible with older versions, but it's best to double check just to be sure.  
-I recommend double checking before updating just to be sure nothing breaks.  
+This refers to minor code changes and bug fixes that should not require changes when relied upon as a dependent, this includes support for new handlers or fixing existing handlers that are not working as expected. This should be compatible with older versions, but it's best to double check just to be sure. 
 
 ## Rule
 
