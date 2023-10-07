@@ -5,7 +5,7 @@ Below is a list of websites that have unique rules made just for them.
   
 If you want a website added [click here](https://github.com/DrKain/tidy-url/issues/new?assignees=&labels=&template=add-website.md&title=Website%3A+example.com)  
 
-Total unique rules: 694
+Total unique rules: 724
 
 | Match                         | Rules |
 | :---------------------------- | :---- |
@@ -17,6 +17,7 @@ Total unique rules: 694
 | amp.scmp.com                  | 1     |
 | ampproject.org                | 5     |
 | anrdoezrs.net                 | 1     |
+| api.ffm.to                    | 1     |
 | app.link                      | 16    |
 | apple.com                     | 12    |
 | audible.com                   | 6     |
@@ -31,12 +32,15 @@ Total unique rules: 694
 | bn5x.net                      | 1     |
 | bostonglobe.com               | 1     |
 | boxofficemojo.com             | 1     |
+| buyatoyota.com                | 1     |
 | castorama.fr                  | 1     |
+| cbsnews.com                   | 2     |
 | change.org                    | 1     |
 | click.pstmrk.it               | 1     |
 | cnbc.com                      | 1     |
 | cnn.com                       | 1     |
 | cookiepro.com                 | 2     |
+| cooking.nytimes.com           | 10    |
 | countdown.co.nz               | 4     |
 | discord.com                   | 1     |
 | dlgamer.com                   | 1     |
@@ -62,7 +66,7 @@ Total unique rules: 694
 | getmusicbee.com               | 1     |
 | go2cloud.org                  | 1     |
 | gog.com                       | 1     |
-| google.com                    | 19    |
+| google.com                    | 23    |
 | greenmangaming.com            | 5     |
 | hbomax.com                    | 1     |
 | honeycode.aws                 | 12    |
@@ -72,12 +76,14 @@ Total unique rules: 694
 | imgur.com                     | 1     |
 | imp.i305175.net               | 1     |
 | indeed.com                    | 2     |
+| independent.co.uk             | 2     |
 | indiegala.com                 | 1     |
 | instagram.com                 | 3     |
 | inyourarea.co.uk              | 3     |
 | itch.io                       | 1     |
 | jdoqocy.com                   | 1     |
 | jf79.net                      | 4     |
+| jobs.venturebeat.com          | 1     |
 | joybuggy.com                  | 1     |
 | justwatch.com                 | 5     |
 | knowyourmeme.com              | 1     |
@@ -85,6 +91,7 @@ Total unique rules: 694
 | kqzyfj.com                    | 3     |
 | l.messenger.com               | 1     |
 | lenovo.com                    | 6     |
+| lenovo.vzew.net               | 1     |
 | linkedin.com                  | 16    |
 | linksynergy.com               | 3     |
 | lowes.com                     | 3     |
@@ -110,6 +117,8 @@ Total unique rules: 694
 | nuuvem.com                    | 3     |
 | office.com                    | 1     |
 | ojrq.net                      | 1     |
+| optigruen.com                 | 3     |
+| osi.rosenberger.com           | 2     |
 | pbtech.co.nz                  | 1     |
 | pinterest.com                 | 1     |
 | pixiv.net                     | 3     |
@@ -132,6 +141,7 @@ Total unique rules: 694
 | squarespace.com               | 6     |
 | stacks.wellcomecollection.org | 1     |
 | startpage.com                 | 1     |
+| stats.newswire.com            | 1     |
 | steamcommunity.com            | 1     |
 | store.steampowered.com        | 1     |
 | studentbeans.com              | 1     |
@@ -153,6 +163,7 @@ Total unique rules: 694
 | washingtonpost.com            | 2     |
 | watchworthy.app               | 1     |
 | wattpad.com                   | 3     |
+| wfaa.com                      | 1     |
 | wingamestore.com              | 1     |
 | wish.com                      | 1     |
 | wsj.com                       | 1     |
