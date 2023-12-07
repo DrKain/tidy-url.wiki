@@ -5,11 +5,12 @@ Below is a list of websites that have unique rules made just for them.
   
 If you want a website added [click here](https://github.com/DrKain/tidy-url/issues/new?assignees=&labels=&template=add-website.md&title=Website%3A+example.com)  
 
-Total unique rules: 724
+Total unique rules: 767
 
 | Match                         | Rules |
 | :---------------------------- | :---- |
 | 2game.com                     | 1     |
+| adclick.g.doubleclick.net     | 1     |
 | adtraction.com                | 1     |
 | aliexpress.com                | 42    |
 | amazon.com                    | 50    |
@@ -34,11 +35,13 @@ Total unique rules: 724
 | boxofficemojo.com             | 1     |
 | buyatoyota.com                | 1     |
 | castorama.fr                  | 1     |
+| cbc.ca                        | 3     |
 | cbsnews.com                   | 2     |
 | change.org                    | 1     |
 | click.pstmrk.it               | 1     |
 | cnbc.com                      | 1     |
 | cnn.com                       | 1     |
+| connect.studentbeans.com      | 1     |
 | cookiepro.com                 | 2     |
 | cooking.nytimes.com           | 10    |
 | countdown.co.nz               | 4     |
@@ -46,11 +49,14 @@ Total unique rules: 724
 | dlgamer.com                   | 1     |
 | dpbolvw.net                   | 1     |
 | dreamgame.com                 | 1     |
+| dyno.gg                       | 1     |
 | ebay.com                      | 21    |
 | emjcd.com                     | 1     |
 | etail.market                  | 1     |
 | etsy.com                      | 6     |
 | eufy.com                      | 1     |
+| eufylife.com                  | 1     |
+| eufylife.com                  | 1     |
 | express.co.uk                 | 1     |
 | facebook.com                  | 8     |
 | fanatical.com                 | 5     |
@@ -94,6 +100,7 @@ Total unique rules: 724
 | lenovo.vzew.net               | 1     |
 | linkedin.com                  | 16    |
 | linksynergy.com               | 3     |
+| local12.com                   | 1     |
 | lowes.com                     | 3     |
 | macgamestore.com              | 1     |
 | manymorestores.com            | 1     |
@@ -132,12 +139,12 @@ Total unique rules: 724
 | quizlet.com                   | 2     |
 | ranker.com                    | 5     |
 | redbubble.com                 | 1     |
-| reddit.com                    | 12    |
+| reddit.com                    | 13    |
 | redirect.viglink.com          | 1     |
 | shopee.com                    | 8     |
 | sjv.io                        | 1     |
 | solodeportes.com.ar           | 2     |
-| spotify.com                   | 4     |
+| spotify.com                   | 6     |
 | squarespace.com               | 6     |
 | stacks.wellcomecollection.org | 1     |
 | startpage.com                 | 1     |
@@ -159,7 +166,9 @@ Total unique rules: 724
 | tvguide.com                   | 1     |
 | twitch.tv                     | 3     |
 | twitter.com                   | 4     |
+| urldefense.proofpoint.com     | 1     |
 | voidu.com                     | 1     |
+| walmart.com                   | 30    |
 | washingtonpost.com            | 2     |
 | watchworthy.app               | 1     |
 | wattpad.com                   | 3     |
