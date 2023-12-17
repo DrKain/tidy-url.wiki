@@ -5,7 +5,7 @@ Below is a list of websites that have unique rules made just for them.
   
 If you want a website added [click here](https://github.com/DrKain/tidy-url/issues/new?assignees=&labels=&template=add-website.md&title=Website%3A+example.com)  
 
-Total unique rules: 767
+Total unique rules: 768
 
 | Match                         | Rules |
 | :---------------------------- | :---- |
@@ -45,6 +45,7 @@ Total unique rules: 767
 | cookiepro.com                 | 2     |
 | cooking.nytimes.com           | 10    |
 | countdown.co.nz               | 4     |
+| curseforge.com                | 1     |
 | discord.com                   | 1     |
 | dlgamer.com                   | 1     |
 | dpbolvw.net                   | 1     |
