@@ -127,6 +127,17 @@ const rule = { decode: { param: 'target', lookFor: 'url' } };
 // Result: https://github.com/DrKain/tidy-url/
 ```
 
+Example 3: Custom Handlers  
+This rule uses custom handlers. You can read more about them [here](https://github.com/DrKain/tidy-url/wiki/Custom-Handlers)
+
+```js
+{
+    name: 'click.redditmail.com',
+    match: /click.redditmail.com/i,
+    decode: { handler: 'click.redditmail.com' }
+}
+```
+
 ## rev
 
 <sup>Type: boolean</sup>  
