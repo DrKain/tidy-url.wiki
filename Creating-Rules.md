@@ -6,15 +6,18 @@ Explanation of how the versioning works found here: https://github.com/DrKain/ti
 
 ```js
 {
-  name: 'google.com',
-  match: /www\.google\.com/i,
-  rules: [
-    'sourceid', 'client', 'aqs', 'sxsrf', 'uact', 'ved', 'iflsig', 'source',
-    'ei', 'oq', 'gs_lcp', 'sclient', 'bih', 'biw', 'sa', 'dpr', 'rlz'
- ],
- amp: /www\.google\.com\/amp\/s\/(.*)/gim,
- redirect: 'url'
-}
+        name: 'google.com',
+        match: /www.google\..*/i,
+        rules: [
+            'sourceid', 'client', 'aqs', 'sxsrf', 'uact', 'ved', 'iflsig', 'source',
+            'ei', 'oq', 'gs_lcp', 'sclient', 'bih', 'biw', 'sa', 'dpr', 'rlz',
+            'gs_lp', 'sca_esv', 'si', 'gs_l'
+        ],
+        amp: {
+            regex: /www\.google\.(?:.*)\/amp\/s\/(.*)/gim,
+        },
+        redirect: 'url'
+    }
 ```
 
 <hr>
@@ -89,18 +92,33 @@ const rule = { redirect: 'url' };
 
 ## amp
 
-<sup>Type: RegExp</sup>  
-Attempt to de-amp a link using regex. The result of the first capturing group will be considered a URL (and verified).  
-When matched `https://` will be added to the start of the link and `amp/` will be removed from the end.
+<sup>Type: object</sup>  
 
-You can enable or disable the handling of amp links by setting `allow_amp` to `true`.  
-See the [AMP Links](https://github.com/DrKain/tidy-url/wiki/AMP-Links) wiki page for more information.
+There are two methods available for AMP links.
+
+The first is simple regex, the result of the first capturing group will be considered a URL (and verified). When matched `https://` will be added to the start of the link and `amp/` will be removed from the end.
 
 ```js
-const input = 'https://www.google.com/amp/s/website.com%2Fa-normal-page%3Famp/';
-const rule = { amp: /www.google.com\/amp\/s\/(.*)/gim };
+const input = "https://www.google.com/amp/s/website.com%2Fa-normal-page%3Famp/";
+const rule = { amp: { regex: /www.google.com\/amp\/s\/(.*)/gim } };
 // Result: https://website.com/a-normal-page/
 ```
+
+The second is replacing plain text or a regex match with nothing or an empty string. An example of this is as follows:
+
+```js
+const input = 'https://amp.website.com/a-normal-page/';
+const rule = {
+    replace: {
+        text: 'amp.website.com',
+        with: 'website.com'
+    }
+};
+// Result: https://website.com/a-normal-page/
+```
+
+You can enable or disable the handling of amp links by setting `config.allowAMP` to `true`.  
+See the [AMP Links](https://github.com/DrKain/tidy-url/wiki/AMP-Links) wiki page for more information.
 
 ## decode
 
