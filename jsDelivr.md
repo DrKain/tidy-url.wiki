@@ -1,4 +1,4 @@
-As of 1.2.0 onward a webpacked version will be included in the `lib` directory. You can access this through [jsdelivr.net](jsdelivr.net).
+As of 1.2.0 onward a webpacked version will be included in the `lib` directory. You can access this through [jsdelivr.net](https://jsdelivr.com).
 
 ### Usage
 
