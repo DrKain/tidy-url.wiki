@@ -5,14 +5,15 @@ Below is a list of websites that have unique rules made just for them.
   
 If you want a website added [click here](https://github.com/DrKain/tidy-url/issues/new?assignees=&labels=&template=add-website.md&title=Website%3A+example.com)  
 
-Total unique rules: 768
+Total unique rules: 831
 
 | Match                         | Rules |
 | :---------------------------- | :---- |
+| 0yxjo.mjt.lu                  | 1     |
 | 2game.com                     | 1     |
 | adclick.g.doubleclick.net     | 1     |
 | adtraction.com                | 1     |
-| aliexpress.com                | 42    |
+| aliexpress.com                | 43    |
 | amazon.com                    | 50    |
 | amp.dw.com                    | 1     |
 | amp.scmp.com                  | 1     |
@@ -36,9 +37,11 @@ Total unique rules: 768
 | buyatoyota.com                | 1     |
 | castorama.fr                  | 1     |
 | cbc.ca                        | 3     |
-| cbsnews.com                   | 2     |
+| cbsnews.com                   | 3     |
 | change.org                    | 1     |
+| chess.com                     | 1     |
 | click.pstmrk.it               | 1     |
+| click.redditmail.com          | 1     |
 | cnbc.com                      | 1     |
 | cnn.com                       | 1     |
 | connect.studentbeans.com      | 1     |
@@ -46,7 +49,9 @@ Total unique rules: 768
 | cooking.nytimes.com           | 10    |
 | countdown.co.nz               | 4     |
 | curseforge.com                | 1     |
-| discord.com                   | 1     |
+| dailymail.co.uk               | 2     |
+| deals.dominos.co.nz           | 1     |
+| discord.com                   | 2     |
 | dlgamer.com                   | 1     |
 | dpbolvw.net                   | 1     |
 | dreamgame.com                 | 1     |
@@ -69,21 +74,26 @@ Total unique rules: 768
 | gamersgate.com                | 1     |
 | gamesload.com                 | 1     |
 | gamesplanet.com               | 1     |
+| garageclothing.com            | 2     |
 | gate.sc                       | 1     |
 | getmusicbee.com               | 1     |
 | go2cloud.org                  | 1     |
-| gog.com                       | 1     |
+| gog.com                       | 7     |
+| gog.salesmanago.com           | 4     |
 | google.com                    | 23    |
 | greenmangaming.com            | 5     |
+| hashnode.com                  | 1     |
 | hbomax.com                    | 1     |
 | honeycode.aws                 | 12    |
 | hubspot.com                   | 2     |
 | humblebundle.com              | 5     |
+| hypable.com                   | 1     |
 | imdb.com                      | 11    |
 | imgur.com                     | 1     |
 | imp.i305175.net               | 1     |
 | indeed.com                    | 2     |
 | independent.co.uk             | 2     |
+| indiatoday.in                 | 1     |
 | indiegala.com                 | 1     |
 | instagram.com                 | 3     |
 | inyourarea.co.uk              | 3     |
@@ -111,6 +121,7 @@ Total unique rules: 768
 | medium.com                    | 1     |
 | microsoft.com                 | 2     |
 | mightyape                     | 1     |
+| milkrun.com                   | 2     |
 | mouser.com                    | 1     |
 | msn.com                       | 3     |
 | music.apple.com               | 5     |
@@ -127,12 +138,14 @@ Total unique rules: 768
 | ojrq.net                      | 1     |
 | optigruen.com                 | 3     |
 | osi.rosenberger.com           | 2     |
+| patchbot.io                   | 1     |
 | pbtech.co.nz                  | 1     |
 | pinterest.com                 | 1     |
 | pixiv.net                     | 3     |
 | play.google.com               | 2     |
 | playbook.com                  | 1     |
 | plex.tv                       | 4     |
+| porndude.link                 | 1     |
 | primevideo.com                | 2     |
 | producthunt.com               | 1     |
 | psychologytoday.com           | 1     |
@@ -140,22 +153,30 @@ Total unique rules: 768
 | quizlet.com                   | 2     |
 | ranker.com                    | 5     |
 | redbubble.com                 | 1     |
-| reddit.com                    | 13    |
+| reddit.com                    | 15    |
 | redirect.viglink.com          | 1     |
+| s.amazon-adsystem.com         | 6     |
+| s.pemsrv.com                  | 10    |
+| seek.co.nz                    | 2     |
+| seekbusiness.com.au           | 2     |
+| seekvolunteer.co.nz           | 2     |
 | shopee.com                    | 8     |
 | sjv.io                        | 1     |
 | solodeportes.com.ar           | 2     |
 | spotify.com                   | 6     |
 | squarespace.com               | 6     |
 | stacks.wellcomecollection.org | 1     |
+| stardockentertainment.info    | 1     |
 | startpage.com                 | 1     |
 | stats.newswire.com            | 1     |
 | steamcommunity.com            | 1     |
+| steamcommunity.com/linkfilter | 1     |
 | store.steampowered.com        | 1     |
 | studentbeans.com              | 1     |
 | support-dev.discord.com       | 1     |
 | syteapi.com                   | 1     |
 | techcrunch.com                | 3     |
+| theguardian.com               | 4     |
 | thewarehouse.co.nz            | 6     |
 | threadless.com                | 3     |
 | ticketmaster.co.nz            | 1     |
@@ -177,6 +198,9 @@ Total unique rules: 768
 | wingamestore.com              | 1     |
 | wish.com                      | 1     |
 | wsj.com                       | 1     |
+| xhamster.com                  | 1     |
+| xvideos.com                   | 1     |
+| xvideos.red                   | 3     |
 | yahoo.com                     | 6     |
 | yandex.com                    | 5     |
 | youtube.com                   | 8     |
