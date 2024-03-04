@@ -18,17 +18,19 @@ https://cdn.jsdelivr.net/npm/tidy-url@1.14/lib/tidyurl.min.js
 You'd use this like so:
 
 ```html
-<script src='https://cdn.jsdelivr.net/npm/tidy-url@1.14/lib/tidyurl.min.js'>
+<script src='https://cdn.jsdelivr.net/npm/tidy-url@1.15/lib/tidyurl.min.js'>
 ```
 
 ```js
 tidyurl.clean('https://google.com');
 ```
 
+Make sure you update the version to the latest, or whatever one you want to use `tidy-url@1.15`
+
 ### Userscript
 
 You can also add this to any UserScript with the following line:
 
 ```js
-// @require      https://cdn.jsdelivr.net/npm/tidy-url@1.14/lib/tidyurl.min.js
+// @require      https://cdn.jsdelivr.net/npm/tidy-url@1.15/lib/tidyurl.min.js
 ```
