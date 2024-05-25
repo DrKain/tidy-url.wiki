@@ -5,7 +5,7 @@ Below is a list of websites that have unique rules made just for them.
   
 If you want a website added [click here](https://github.com/DrKain/tidy-url/issues/new?assignees=&labels=&template=add-website.md&title=Website%3A+example.com)  
 
-Total unique rules: 847
+Total unique rules: 875
 
 | Match                         | Rules |
 | :---------------------------- | :---- |
@@ -33,6 +33,7 @@ Total unique rules: 847
 | blog.twitch.tv                | 1     |
 | bn5x.net                      | 1     |
 | bostonglobe.com               | 1     |
+| bostonherald.com              | 4     |
 | boxofficemojo.com             | 1     |
 | businesstoday.in              | 1     |
 | buyatoyota.com                | 1     |
@@ -58,6 +59,7 @@ Total unique rules: 847
 | dreamgame.com                 | 1     |
 | dyno.gg                       | 1     |
 | ebay.com                      | 21    |
+| elprogreso.es                 | 1     |
 | emjcd.com                     | 1     |
 | etail.market                  | 1     |
 | etsy.com                      | 6     |
@@ -82,7 +84,7 @@ Total unique rules: 847
 | go2cloud.org                  | 1     |
 | gog.com                       | 7     |
 | gog.salesmanago.com           | 4     |
-| google.com                    | 23    |
+| google.com                    | 24    |
 | greenmangaming.com            | 5     |
 | hashnode.com                  | 1     |
 | hbomax.com                    | 1     |
@@ -112,6 +114,7 @@ Total unique rules: 847
 | ladysmithchronicle.com        | 1     |
 | lenovo.com                    | 6     |
 | lenovo.vzew.net               | 1     |
+| libretro.com                  | 1     |
 | linkedin.com                  | 16    |
 | linksynergy.com               | 3     |
 | local12.com                   | 1     |
@@ -127,6 +130,7 @@ Total unique rules: 847
 | microsoft.com                 | 2     |
 | mightyape                     | 1     |
 | milkrun.com                   | 2     |
+| mirror.co.uk                  | 1     |
 | mouser.com                    | 1     |
 | msn.com                       | 3     |
 | music.apple.com               | 5     |
@@ -134,6 +138,7 @@ Total unique rules: 847
 | nbcconnecticut.com            | 1     |
 | nbcnews.com                   | 2     |
 | news.artnet.com               | 1     |
+| news.com.au                   | 1     |
 | newsflare.com                 | 1     |
 | newsletter.manor.ch           | 1     |
 | newsweek.com                  | 2     |
@@ -152,6 +157,7 @@ Total unique rules: 847
 | pixiv.net                     | 3     |
 | play.google.com               | 2     |
 | playbook.com                  | 1     |
+| playshoptitans.com            | 5     |
 | plex.tv                       | 4     |
 | porndude.link                 | 1     |
 | primevideo.com                | 2     |
@@ -160,8 +166,9 @@ Total unique rules: 847
 | qflm.net                      | 1     |
 | quizlet.com                   | 2     |
 | ranker.com                    | 5     |
+| realestate.com.au             | 9     |
 | redbubble.com                 | 1     |
-| reddit.com                    | 15    |
+| reddit.com                    | 16    |
 | redirect.viglink.com          | 1     |
 | s.amazon-adsystem.com         | 6     |
 | s.pemsrv.com                  | 10    |
@@ -177,6 +184,7 @@ Total unique rules: 847
 | stardockentertainment.info    | 1     |
 | startpage.com                 | 1     |
 | stats.newswire.com            | 1     |
+| steam.gs                      | 1     |
 | steamcommunity.com            | 1     |
 | steamcommunity.com/linkfilter | 1     |
 | store.steampowered.com        | 1     |
@@ -184,6 +192,7 @@ Total unique rules: 847
 | support-dev.discord.com       | 1     |
 | syteapi.com                   | 1     |
 | techcrunch.com                | 3     |
+| the-sun.com                   | 1     |
 | theguardian.com               | 4     |
 | thenewsminute.com             | 1     |
 | thewarehouse.co.nz            | 6     |
@@ -209,7 +218,7 @@ Total unique rules: 847
 | wingamestore.com              | 1     |
 | wish.com                      | 1     |
 | wsj.com                       | 1     |
-| www.elprogreso.es             | 1     |
+| wvva.com                      | 1     |
 | xhamster.com                  | 1     |
 | xvideos.com                   | 1     |
 | xvideos.red                   | 3     |
